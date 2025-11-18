@@ -1,0 +1,1 @@
+// Arquivo neutralizado para evitar conflitos de compilação.
